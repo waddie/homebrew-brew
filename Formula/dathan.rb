@@ -1,8 +1,8 @@
 class Dathan < Formula
   desc "Highlight source code to HTML, Hiccup or ANSI using Helix's grammars"
   homepage "https://github.com/waddie/dathan"
-  url "https://github.com/waddie/dathan/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "090e5d1dc9dfa15f31224a2b05535c788e311894201886443c3182c45a252920"
+  url "https://github.com/waddie/dathan/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "b0550bfcb222ae789b5c02154a62881ae80e401f1d6dcbd22a39d941d2d03ba9"
   license "MIT"
   head "https://github.com/waddie/dathan.git", branch: "main"
 
