@@ -12,9 +12,9 @@ class Dathan < Formula
   end
 
   bottle do
-    root_url "https://github.com/waddie/homebrew-brew/releases/download/dathan-0.10.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "15e910cec26d435d2b4ae32c1dadb0835f0182e3780613a843bd579d110ad5c3"
-    sha256 cellar: :any,                 x86_64_linux: "a385188e444b438621a60ad74f929377a3c9226c14dfeb08e813bd4cec312efd"
+    root_url "https://github.com/waddie/homebrew-brew/releases/download/dathan-0.11.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7a66b457d8176d4031cc5603650e022a9d1a49a529e37f8f8021b64d35d5be9a"
+    sha256 cellar: :any,                 x86_64_linux: "4ff2a087fe9e8a5049d723fd4b37f810b1c9aa15d2d04dec9b34efe0cb3ebad2"
   end
 
   depends_on "rust" => :build
